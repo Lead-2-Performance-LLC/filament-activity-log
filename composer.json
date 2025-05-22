@@ -54,8 +54,8 @@
     "prefer-stable": true,
     "repositories": [
         {
-            "type": "path",
-            "url": "./plugins/ralphjsmit/filament-activity-log"
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-activity-log"
         }
     ]
 }
